@@ -52,7 +52,7 @@ A full-stack project exploring AI-assisted lost-and-found matching, multi-agent 
 A web-based management system concept for rental clients, contracts, expiry tracking, alerts, dashboards, and reporting.
 
 ### [Study Assistant](https://github.com/abhignavemireddy20-stack/Study_Assistant)
-A study-focused assistant project designed to answer questions in simple language.
+A Python and Gemini-powered study assistant with Friendly and Academic response styles. [**Live demo**](https://study-assistant-8mih.onrender.com)
 
 ---
 
