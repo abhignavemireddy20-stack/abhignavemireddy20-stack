@@ -70,6 +70,7 @@ A study-focused assistant project designed to answer questions in simple languag
 I'm interested in connecting with developers, learning from others, and collaborating on meaningful projects.
 
 - **GitHub:** [@abhignavemireddy20-stack](https://github.com/abhignavemireddy20-stack)
+- **LinkedIn:** [Abhigna Vemireddy](https://www.linkedin.com/in/abhigna-vemireddy-b02329370/)
 
 ---
 
